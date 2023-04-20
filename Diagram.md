@@ -10,5 +10,6 @@ Diagrammet bruges til at fremvise opbygning, sammenhæng og struktur af en datab
 Entity Relationship Diagram:
 ![image](https://user-images.githubusercontent.com/111432890/232976211-5350b274-879a-473e-9226-2e63c977ba7a.png)
 
-### Class diagram til E/R-Diagram
+### Class diagram til E/R-Diagram:
+Idéen bag et class diagram er, at give indblik i den forventet arbejds- proces og opgaver.
 ![image](https://user-images.githubusercontent.com/111432890/233346452-5ce054df-149e-49c7-9a15-a39b0646a372.png)
