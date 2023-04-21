@@ -15,6 +15,7 @@ Idéen bag et class diagram er, at give indblik i den forventet arbejds- proces 
 ![image](https://user-images.githubusercontent.com/111432890/233346452-5ce054df-149e-49c7-9a15-a39b0646a372.png)
 
 
-## WireFrame Diagram
+## Wireframe Diagram
 ![image](https://user-images.githubusercontent.com/111432890/233578559-cdcb68cf-5bf0-4484-88ab-ebf18d4c8e63.png)
+![image](https://user-images.githubusercontent.com/111432890/233580966-f1cda735-8ce0-470c-9eb7-1396389cd285.png)
 
